@@ -4,8 +4,8 @@
 namespace lidar_detection
 {
 
-DLDetector::DLDetector(const std::string & model_path)
-: model_path_(model_path)
+DLDetector::DLDetector(const std::string & model_path) /*类外定义成员函数*/
+: model_path_(model_path) /*构造函数(参数):成员1(初值1)...*/
 {
   // TODO: Load model
   // Options:
